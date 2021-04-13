@@ -1,13 +1,9 @@
 Here we report how to download, install and set up the Tensoft library.
 
-## Repository
-The latest version of the project is maintained in the `goal_reaching` branch. Therefore, please remember to switch to the correct branch.
-
 ## Project Download
 There are different methods to download the project; we suggest cloning the repository from GitHub and switching to the correct branch:
 
-    git clone https://github.com/lis-epfl/Tensoft.git
-    git checkout goal_reaching
+    git clone https://github.com/lis-epfl/Tensoft-G21.git
     git submodule update --init --recursive --remote
 
 **Note:** it is also possible to use the SSH URL version to clone the repository on your local machine. Moreover, the `git submodule` command must be executed since the NTRT library is not pulled automatically when the repository is cloned.
