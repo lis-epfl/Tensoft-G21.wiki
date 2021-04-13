@@ -8,8 +8,8 @@ It is important to notice that the actual implementation of NTRT employed in Ten
 
 Wiki Sections:
 
-- [Installation](https://github.com/lis-epfl/Tensoft/wiki/01-Installation)
-- [EAs Execution](https://github.com/lis-epfl/Tensoft/wiki/02-EAs-Execution)
-- [Robot Simulation](https://github.com/lis-epfl/Tensoft/wiki/03-Robot-Simulation)
-- [Data Visualization](https://github.com/lis-epfl/Tensoft/wiki/04-Data-Visualization)
-- [Measurements](https://github.com/lis-epfl/Tensoft/wiki/05-Measurements)
+- [Installation](https://github.com/lis-epfl/Tensoft-G21/wiki/01-Installation)
+- [EAs Execution](https://github.com/lis-epfl/Tensoft-G21/wiki/02-EAs-Execution)
+- [Robot Simulation](https://github.com/lis-epfl/Tensoft-G21/wiki/03-Robot-Simulation)
+- [Data Visualization](https://github.com/lis-epfl/Tensoft-G21/wiki/04-Data-Visualization)
+- [Measurements](https://github.com/lis-epfl/Tensoft-G21/wiki/05-Measurements)
